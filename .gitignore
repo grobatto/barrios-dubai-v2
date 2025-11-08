@@ -1,0 +1,9 @@
+*.HEIC
+*.heic
+
+# Exclude large image directories
+barrios-react/public/fotos guzman ayala/
+barrios-react/public/images/
+barrios-react/public/images-original-backup/
+barrios-react/public/LOGOS/
+.playwright-mcp/
